@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poryad0chni</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Poryad0chni</h1>
+  </header>
+
+  <div class="workspace">
+    <aside id="drawer" class="drawer" aria-hidden="true">
+      <nav class="menu">
+        <button class="menu-item active" data-section="overview">Загальна інфа</button>
+        <button class="menu-item" data-section="myroslav">Мирослав</button>
+        <button class="menu-item" data-section="illia">Ілля</button>
+        <button class="menu-item" data-section="coming-soon">Coming soon</button>
+      </nav>
+    </aside>
+
+    <main class="canvas">
+      <div class="top-bar">
+        <button id="burgerBtn" class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <input
+          id="searchInput"
+          class="search-bar"
+          type="search"
+          placeholder="Пошук по розділах або біографіях..."
+          aria-label="Пошук"
+        />
+      </div>
+
+      <section id="sectionContent" class="info-panel"></section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
