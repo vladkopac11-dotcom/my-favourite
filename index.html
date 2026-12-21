@@ -3,27 +3,93 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Poryad0chni</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>Poryad0chni — Команда та біографії</title>
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <header class="header">
-    <h1>Poryad0chni</h1>
+  <header class="site-header">
+    <div class="brand">
+      <h1 class="brand-title">Poryad0chni</h1>
+      <span class="brand-credit">develop by kom1x</span>
+    </div>
   </header>
 
-  <div class="workspace">
-    <aside id="drawer" class="drawer" aria-hidden="true">
-      <nav class="menu">
-        <button class="menu-item active" data-section="overview">Загальна інфа</button>
-        <button class="menu-item" data-section="myroslav">Мирослав</button>
-        <button class="menu-item" data-section="illia">Ілля</button>
-        <button class="menu-item" data-section="coming-soon">Coming soon</button>
+  <div class="layout">
+    <aside class="drawer open" id="drawer" aria-hidden="false">
+      <nav class="sidebar-nav" aria-label="Навігація по розділах">
+        <button class="menu-item active" type="button" data-section="overview">
+          Загальна інфа
+        </button>
+
+        <div class="menu-group" data-group="myroslav">
+          <div class="menu-group-header">
+            <button class="menu-item" type="button" data-section="myroslav">
+              Мирослав
+            </button>
+            <button
+              class="menu-arrow"
+              type="button"
+              aria-expanded="false"
+              aria-label="Розгорнути розділ Мирослав"
+            >
+              &gt;
+            </button>
+          </div>
+          <div class="submenu">
+            <button class="submenu-item" type="button" data-section="myroslav" data-sub="photos">
+              Фото
+            </button>
+            <button class="submenu-item" type="button" data-section="myroslav" data-sub="bio">
+              Біографія
+            </button>
+            <button class="submenu-item" type="button" data-section="myroslav" data-sub="opinion-comic">
+              Думка комікса
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-group" data-group="illia">
+          <div class="menu-group-header">
+            <button class="menu-item" type="button" data-section="illia">
+              Ілля
+            </button>
+            <button
+              class="menu-arrow"
+              type="button"
+              aria-expanded="false"
+              aria-label="Розгорнути розділ Ілля"
+            >
+              &gt;
+            </button>
+          </div>
+          <div class="submenu">
+            <button class="submenu-item" type="button" data-section="illia" data-sub="photos">
+              Фото
+            </button>
+            <button class="submenu-item" type="button" data-section="illia" data-sub="bio">
+              Біографія
+            </button>
+            <button class="submenu-item" type="button" data-section="illia" data-sub="opinion-comic">
+              Думка комікса
+            </button>
+          </div>
+        </div>
+
+        <button class="menu-item" type="button" data-section="coming-soon">
+          Coming soon
+        </button>
       </nav>
     </aside>
 
-    <main class="canvas">
-      <div class="top-bar">
-        <button id="burgerBtn" class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false">
+    <main class="main-panel">
+      <div class="topbar">
+        <button
+          class="burger-btn open"
+          id="burgerBtn"
+          type="button"
+          aria-expanded="true"
+          aria-label="Перемкнути меню"
+        >
           <span></span>
           <span></span>
           <span></span>
@@ -31,17 +97,17 @@
 
         <input
           id="searchInput"
-          class="search-bar"
+          class="search-input"
           type="search"
           placeholder="Пошук по розділах або біографіях..."
-          aria-label="Пошук"
+          autocomplete="off"
         />
       </div>
 
-      <section id="sectionContent" class="info-panel"></section>
+      <section class="content-card" id="sectionContent"></section>
     </main>
   </div>
 
-  <script src="script.js"></script>
+  <script src="./script.js"></script>
 </body>
 </html>
